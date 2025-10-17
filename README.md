@@ -1,15 +1,5 @@
-# AI Companion × Qloo Hackathon Submission
-**Cultural-Aware AI Avatars Powered by Taste AI™**
+# PROJECT_NAME
 
-![Demo](https://ai-companion-qloo.vercel.app/demo.gif)
+Integrated with AI-Native API and neuro mesh network.
 
-## 🚀 Key Features
-- **Qloo-Powered Personalities**  
-  ```python
-  # Map cultural clusters to avatar traits
-  def set_personality(qloo_cluster):
-      traits = {
-          'music_pref': qloo_cluster['top_music_genre'],
-          'humor_style': 'deadpan' if 'goth' in qloo_cluster['subcultures'] else 'warm'
-      }
-      return traits
+See README_INTEGRATION.md for details.
